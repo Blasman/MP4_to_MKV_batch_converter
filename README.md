@@ -6,4 +6,10 @@ This script was written with the same intent as the [MKVToolNix-missing-ctts-ato
 - [MKVTookNix docker](https://github.com/jlesage/docker-mkvtoolnix) (also available in Unraid app store)
 
 # Usage
-Make sure that file is executable with `chmod +x mp4_to_mkv.sh` and carefully set all required user variables in the script file. Run it and sit back and watch the progress happen.
+Make sure that script is executable with `chmod +x mp4_to_mkv.sh` and carefully set all required user variables in the script file. Run it and sit back and watch the progress happen.
+It is highly recommended to "install" [AtomicParsley](https://github.com/wez/atomicparsley/releases/latest) on host at `/usr/local/bin/AtomicParsley` so that you only convert the files that are actually missing the CTOS ATOM.
+Do that by running the following commands (note that the AtomicParsley binary will be deleted once you reboot your Unraid server):
+```
+cp /path/to/AtomicParsley /usr/local/bin/AtomicParsley
+chmod +x /usr/local/bin/AtomicParsley
+```
